@@ -1,0 +1,63 @@
+export const AVATARS = [
+  {
+    avatar_id: "Thaddeus_ProfessionalLook2_public",
+    name: "Thaddeus Professional Look 2",
+    image: "/images/Thaddeus Professional Look 2.png",
+  },
+  {
+    avatar_id: "Ann_Therapist_public",
+    name: "Ann Therapist",
+    image: "/Images/Ann Therapist.png",
+  },
+  {
+    avatar_id: "Shawn_Therapist_public",
+    name: "Shawn Therapist",
+    image: "/Images/Shawn Therapist.png",
+  },
+  {
+    avatar_id: "Bryan_FitnessCoach_public",
+    name: "Bryan Fitness Coach",
+    image: "/Images/Bryan Fitness Coach.png",
+  },
+  {
+    avatar_id: "Dexter_Doctor_Standing2_public",
+    name: "Dexter Doctor Standing",
+    image: "/Images/Dexter Doctor Standing.png",
+  },
+  {
+    avatar_id: "Elenora_IT_Sitting_public",
+    name: "Elenora Tech Expert",
+    image: "/Images/Elenora Tech Expert.png",
+  },
+];
+
+export const STT_LANGUAGE_LIST = [
+  { label: "Bulgarian", value: "bg", key: "bg", image: "/languages/bg.png" },
+  { label: "Chinese", value: "zh", key: "zh", image: "/languages/zh.png" },
+  { label: "Czech", value: "cs", key: "cs", image: "/languages/cs.png" },
+  { label: "Danish", value: "da", key: "da", image: "/languages/da.png" },
+  { label: "Dutch", value: "nl", key: "nl", image: "/languages/nl.png" },
+  { label: "English", value: "en", key: "en", image: "/languages/en.png" },
+  { label: "Finnish", value: "fi", key: "fi", image: "/languages/fi.png" },
+  { label: "French", value: "fr", key: "fr", image: "/languages/fr.png" },
+  { label: "German", value: "de", key: "de", image: "/languages/de.png" },
+  { label: "Greek", value: "el", key: "el", image: "/languages/el.png" },
+  { label: "Hindi", value: "hi", key: "hi", image: "/languages/hi.png" },
+  { label: "Hungarian", value: "hu", key: "hu", image: "/languages/hu.png" },
+  { label: "Inpngdonesian", value: "id", key: "id", image: "/languages/id.png" },
+  { label: "Italian", value: "it", key: "it", image: "/languages/it.png" },
+  { label: "Japanese", value: "ja", key: "ja", image: "/languages/ja.png" },
+  { label: "Korean", value: "ko", key: "ko", image: "/languages/ko.png" },
+  { label: "Malay", value: "ms", key: "ms", image: "/languages/ms.png" },
+  { label: "Norwegian", value: "no", key: "no", image: "/languages/no.png" },
+  { label: "Polish", value: "pl", key: "pl", image: "/languages/pl.png" },
+  { label: "Portuguese", value: "pt", key: "pt", image: "/languages/pt.png" },
+  { label: "Romanian", value: "ro", key: "ro", image: "/languages/ro.png" },
+  { label: "Russian", value: "ru", key: "ru", image: "/languages/ru.png" },
+  { label: "Slovak", value: "sk", key: "sk", image: "/languages/sk.png" },
+  { label: "Spanish", value: "es", key: "es", image: "/languages/es.png" },
+  { label: "Swedish", value: "sv", key: "sv", image: "/languages/sv.png" },
+  { label: "Turkish", value: "tr", key: "tr", image: "/languages/tr.png" },
+  { label: "Ukrainian", value: "uk", key: "uk", image: "/languages/uk.png" },
+  { label: "Vietnamese", value: "vi", key: "vi", image: "/languages/vi.png" },
+];
